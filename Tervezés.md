@@ -11,7 +11,7 @@ Többszöri egyeztetés után sikerült összeállítani a rendszerrel szemben t
 ### Biztonsági követelmények és célok
 Az online áruházat adminisztrátorok, felhasználók és látogatók használják, velük kerülhet interakcióba a rendszer. Mivel a tőlük érkező kéréseket, viselkedésüket nem tudjuk kontrollálni ezért a velük történő interakcióval számolni kell. A rendszer működtetéséhez szükség lesz a különböző felhasználók bejelentkezési adatainak és az egyes termékek adatainak tárolására. Az adatok között kapcsolatot kell létesíteni a funkcionális követelmények teljesítéséhez. A felhasználókat össze kell kötni a bejelentkezési adataikkal és az elérhető termékekkel.
 * Bizalmasság
-** asd
+> asd
 * Integritás
 * Elérhetőség
 * Autentikáció
