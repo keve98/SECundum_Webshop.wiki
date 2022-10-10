@@ -9,12 +9,29 @@ Többszöri egyeztetés után sikerült összeállítani a rendszerrel szemben t
 
 
 ### Biztonsági követelmények és célok
-Az online áruházat adminisztrátorok, felhasználók és látogatók használják, velük kerülhet interakcióba a rendszer. Mivel a tőlük érkező kéréseket, viselkedésüket nem tudjuk kontrollálni ezért a velük történő interakcióval számolni kell. A rendszer működtetéséhez szükség lesz a különböző felhasználók bejelentkezési adatainak és az egyes termékek adatainak tárolására. Az adatok között kapcsolatot kell létesíteni a funkcionális követelmények teljesítéséhez. A felhasználókat össze kell kötni a bejelentkezési adataikkal és az elérhető termékekkel.
+Az online áruházat adminisztrátorok, felhasználók és látogatók használják, velük kerülhet interakcióba a rendszer. Mivel a tőlük érkező kéréseket, viselkedésüket nem tudjuk kontrollálni ezért a velük történő interakcióval számolni kell. A rendszer működtetéséhez szükség lesz a különböző felhasználók bejelentkezési adatainak és az egyes termékek adatainak tárolására. Az adatok között kapcsolatot kell létesíteni a funkcionális követelmények teljesítéséhez. A felhasználókat össze kell kötni a bejelentkezési adataikkal és az elérhető termékekkel. Megkülönböztetünk felhasználók által feltöltött képeket és admin által feltöltött képeket, továbbiakban képek és admin képek.
 * Bizalmasság
-> asd
+  * A felhasználók regisztrációval kapcsolatos adatait csak ők maguk és az adminisztrátorok ismerik.
+  * Az adminisztrátorok minden felhasználó regisztrációval kapcsolatos adataikhoz hozzáférnek.
+  * Megjegyzések a látogatók számára nem, csak bejelentkezés után láthatóak.
+  * Admin képeket csak adminisztrátorok láthatnak.
 * Integritás
+  * Az adminisztrátorok képeket, admin képeket és megjegyzéseket módosíthatnak és törölhetnek.
+  * A regisztrált felhasználók csak a saját feltöltött képeiket és megjegyzéseiket módosíthatják.
+  * Csak a regisztrált felhasználó tölthet le képeket.
+  * Az adminisztrátorok csak admin képeket tölthetnek le funkcionalitás tesztelése céljából.
 * Elérhetőség
+  * Online áruházhoz hűen az állandó rendelkezésre állást minden funkcióhoz biztosítani kell.
 * Autentikáció
+  * Felhasználók csak bejelentkezés után használhatják az online áruház funkcióit.
+  * Felhasználói fiókot a felhasználók hozzák létre.
 * Autorizáció
+  * Letöltés, feltöltés, megjegyzés írása, módosítás és törlés szerepkörhöz kötött tevékenység.
 * Auditálás
+  * A felhasználói és adminisztrátori tevékenységet naplózni kell.
 
+A biztonsági célok közé tartozik: biztonságos adattárolás, naplózás, szerepkör alapú hozzáférés-védelem és funkcióelérés, felhasználói fiókok menedzsmentje.
+
+## Architektúra tervek
+
+## Tesztelési tervek
