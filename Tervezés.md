@@ -4,8 +4,8 @@ VALAMI RIZSA
 ### Funkcionális követelmények
 Többszöri egyeztetés után sikerült összeállítani a rendszerrel szemben támasztott funkcionális követelményeket. A rendszernek többféle felhasználója lesz(adminisztrátor, felhasználó, látogató), így sokféle szcenárióra kell felkészíteni. A legfontosabb felhasználói szcenáriókat az alábbi ábrák ismertetik.
 * A látogatónak tudnia kell regisztrálni, és létező fiókkal bejelentkezni és keresni.
-* A regisztrált felhasználónak tudnia kell fájlokat letölteni, feltölteni, keresni és megjegyzést hozzáfűzni.
-* Az adminisztrátornak tudnia kell adatokat módosítania, törölnie.
+* A regisztrált felhasználónak tudnia kell fájlokat letölteni, feltölteni, keresni és megjegyzést hozzáfűzni, valamint képes törölni is, de csak az általa feltöltött képek közül.
+* Az adminisztrátornak tudnia kell adatokat módosítania, törölnie, keresnie, valamint teszt jelleggel feltöltenie és letöltenie admin képeket.
 
 
 ### Biztonsági követelmények és célok
@@ -17,8 +17,8 @@ Az online áruházat adminisztrátorok, felhasználók és látogatók használj
   * Admin képeket csak adminisztrátorok láthatnak.
 * Integritás
   * Az adminisztrátorok képeket, admin képeket és megjegyzéseket módosíthatnak és törölhetnek.
-  * A regisztrált felhasználók csak a saját feltöltött képeiket és megjegyzéseiket módosíthatják.
-  * Csak a regisztrált felhasználó tölthet le képeket.
+  * A regisztrált felhasználók csak a saját feltöltött képeiket és megjegyzéseiket módosíthatják és törölhetik.
+  * Csak a regisztrált felhasználó tölthet fel és le képeket.
   * Az adminisztrátorok csak admin képeket tölthetnek le funkcionalitás tesztelése céljából.
 * Elérhetőség
   * Online áruházhoz hűen az állandó rendelkezésre állást minden funkcióhoz biztosítani kell.
