@@ -46,8 +46,10 @@ A felhasználók számára elérhető interfészek:
 * Törlés: Ezen az interfészen keresztül tudják a felhasználók törölni a saját képeiket és megjegyzéseiket, valamint az adminisztrátorok törölni tudják a szerintük nem helytálló megjegyzéseket vagy képeket.
 * Megjegyzés írása: A felhasználók ezen az interfészen keresztül tudnak megjegyzéseket fűzni az egyes képekhez.
 * Módosítás: A felhasználók és adminisztrátorok ezen az interfészen keresztül tudják módosítani a megjegyzéseket és képeket.
+* Felhasználók és képek összerendelése: 
 
-A felhasználói adatokat adatbázisban tároljuk.
+A felhasználói adatokat, valamint a képeket és a hozzájuk tartozó adatokat közös adatbázisban, de külön táblában tároljuk. Az adatokat külön logikai komponens fogja kezelni. A képek tárolása és kezelése is hasonló módon lesz implementálva. Egy adatbázissal tervezünk, emiatt nem kell a felhasználói adatkezelő és a képkezelő funkció között interfészeket megvalósítani, hiszen mindkét komponens ugyanahhoz az adatbázishoz fér hozzá. Így a képkezelő funkció is látni fogja a felhasználói azonosítókat és a felhasználókhoz/adminokhoz tartozó jogosultságokat, ezért dönthet a képeken végrehajtott tevékenységek engedélyezéséről vagy tiltásáról.
+A rendszer komponens diagramján UMLsec segítségével jelenítünk meg biztonsági követelményeket. A rendszer szempontjából kritikus fontosságú erőforrások a közös adatbázis és a napló, ezért critical sztereotípiával láttuk el. Az adatbázist és a naplót felhasználói és képkezelői komponensek dependenciákon keresztül mutatják függésüket az erőforrásoktól. A dependenciák szintén sztereotípiákkal vannak jellemezve. Mind az interfészeken, mind a komponenseken jelölten mutatjuk, hogy a rendszer milyen aspektusait kell védeni.
 
 ### A rendszer viselkedése
 A rendszer viselkedésének tervezéséhez minden use-case diagramhoz készítünk szekvencia diagramot. 
