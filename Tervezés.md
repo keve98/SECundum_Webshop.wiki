@@ -38,11 +38,15 @@ A terveket különféle UML diagramok segítségével vizualizáljuk. Komponens 
 A felhasználók számára elérhető interfészek:
 * Felhasználói fiók létrehozása: A felhasználók ezen az interfészen keresztül tudják létrehozni a fiókjukat.
 * Bejelentkezés: A felhasználók ezen az interfészen keresztül tudnak bejelentkezni a webshopba.
-* Felhasználói adat módosítása: A felhasználók ezen az interfészen keresztül tudják módosítani személyes adataikat.
+* Felhasználói adat módosítása: A felhasználók ezen az interfészen keresztül tudják módosítani a megadott adataikat.
 * Felhasználói adat lekérdezése: Egy felhasználó adatait ezen az interfészen keresztül lehet lekérni.
 * Kép letöltése: Ezen az interfészen keresztül tudnak a felhasználók és adminisztrátorok képeket letölteni. Különbséget teszünk felhasználói és adminisztrátori kép letöltése között.
 * Kép feltöltés: A felhasználók és adminisztrátorok ezen az interfészen keresztül tudnak képeket feltölteni. Különbséget teszünk felhasználói és adminisztrátori kép feltöltése között.
 * Keresés: Ezen az interfészen keresztül tudnak az adminisztrátorok, bejelentkezett felhasználók és látogatók keresni a webshop képei között.
 * Törlés: Ezen az interfészen keresztül tudják a felhasználók törölni a saját képeiket és megjegyzéseiket, valamint az adminisztrátorok törölni tudják a szerintük nem helytálló megjegyzéseket vagy képeket.
+* Megjegyzés írása: A felhasználók ezen az interfészen keresztül tudnak megjegyzéseket fűzni az egyes képekhez.
+* Módosítás: A felhasználók és adminisztrátorok ezen az interfészen keresztül tudják módosítani a megjegyzéseket és képeket.
+
+A felhasználói adatokat adatbázisban tároljuk.
 
 ## Tesztelési tervek
