@@ -49,4 +49,7 @@ A felhasználók számára elérhető interfészek:
 
 A felhasználói adatokat adatbázisban tároljuk.
 
+### A rendszer viselkedése
+A rendszer viselkedésének tervezéséhez minden use-case diagramhoz készítünk szekvencia diagramot. 
+
 ## Tesztelési tervek
