@@ -33,5 +33,16 @@ Az online áruházat adminisztrátorok, felhasználók és látogatók használj
 A biztonsági célok közé tartozik: biztonságos adattárolás, naplózás, szerepkör alapú hozzáférés-védelem és funkcióelérés, felhasználói fiókok menedzsmentje.
 
 ## Architektúra tervek
+A terveket különféle UML diagramok segítségével vizualizáljuk. Komponens diagramon ábrázoljuk a rendszer struktúráját, szekvencia diagramon pedig a rendszer viselkedését.
+### A rendszer struktúrája
+A felhasználók számára elérhető interfészek:
+* Felhasználói fiók létrehozása: A felhasználók ezen az interfészen keresztül tudják létrehozni a fiókjukat.
+* Bejelentkezés: A felhasználók ezen az interfészen keresztül tudnak bejelentkezni a webshopba.
+* Felhasználói adat módosítása: A felhasználók ezen az interfészen keresztül tudják módosítani személyes adataikat.
+* Felhasználói adat lekérdezése: Egy felhasználó adatait ezen az interfészen keresztül lehet lekérni.
+* Kép letöltése: Ezen az interfészen keresztül tudnak a felhasználók és adminisztrátorok képeket letölteni. Különbséget teszünk felhasználói és adminisztrátori kép letöltése között.
+* Kép feltöltés: A felhasználók és adminisztrátorok ezen az interfészen keresztül tudnak képeket feltölteni. Különbséget teszünk felhasználói és adminisztrátori kép feltöltése között.
+* Keresés: Ezen az interfészen keresztül tudnak az adminisztrátorok, bejelentkezett felhasználók és látogatók keresni a webshop képei között.
+* Törlés: Ezen az interfészen keresztül tudják a felhasználók törölni a saját képeiket és megjegyzéseiket, valamint az adminisztrátorok törölni tudják a szerintük nem helytálló megjegyzéseket vagy képeket.
 
 ## Tesztelési tervek
