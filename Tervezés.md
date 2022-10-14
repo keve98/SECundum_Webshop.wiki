@@ -55,3 +55,14 @@ A rendszer komponens diagramján UMLsec segítségével jelenítünk meg biztons
 A rendszer viselkedésének tervezéséhez minden use-case diagramhoz készítünk szekvencia diagramot. 
 
 ## Tesztelési tervek
+
+### Funkcionális tesztelés
+
+Az alkalmazás használatát biztosító legfontosabb funkciók működésének helyességének eldöntéséről a funkcionális tesztelési tervek elengedetlenek. Ezekkel képesek vagyunk szimulálni, hogy az alkalmazásban szereplő különböző felhasználók milyen interakciókat hajthatnak végre a felületen. Ezek alapján az alkalmazás működéséhez közvetlen kapcsolódó funkcionális tesztelési esetek a következők:
+
+* Egy új felhasználó tud regisztrálni a felületre, majd a regisztrált adatokkal képes bejelentkezni.
+* Az alkalmazás képes CAFF fájlokat megjeleníteni.
+* A felhasználóknak módjukban áll saját CAFF fájljaikat feltölteni, illetve a már feltöltött CAFF fájlok között képesek keresni és azokat letölteni, vagy megjegyzést fűzni hozzájuk.
+* Egy adminisztrátor felhasználó képes például már feltöltött CAFF fájlok törlésére és megjegyzés hozzáfűzésére.
+
+### Biztonsági tesztelés
