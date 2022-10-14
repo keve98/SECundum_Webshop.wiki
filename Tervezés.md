@@ -58,7 +58,7 @@ A rendszer viselkedésének tervezéséhez minden use-case diagramhoz készítü
 
 ### Funkcionális tesztelés
 
-Az alkalmazás használatát biztosító legfontosabb funkciók működésének helyességének eldöntéséről a funkcionális tesztelési tervek elengedetlenek. Ezekkel képesek vagyunk szimulálni, hogy az alkalmazásban szereplő különböző felhasználók milyen interakciókat hajthatnak végre a felületen. Ezek alapján az alkalmazás működéséhez közvetlen kapcsolódó funkcionális tesztelési esetek a következők:
+Az alkalmazás használatát biztosító legfontosabb funkciók működésének helyességének eldöntéséről a funkcionális tesztelési tervek elengedhetetlenek. Ezekkel képesek vagyunk szimulálni, hogy az alkalmazásban szereplő különböző felhasználók, adminok vagy látogatók milyen interakciókat hajthatnak végre a felületen. Ezek alapján az alkalmazás működéséhez közvetlen kapcsolódó funkcionális tesztelési esetek a következők:
 
 * Egy új felhasználó tud regisztrálni a felületre, majd a regisztrált adatokkal képes bejelentkezni.
 * Az alkalmazás képes CAFF fájlokat megjeleníteni.
@@ -67,7 +67,7 @@ Az alkalmazás használatát biztosító legfontosabb funkciók működésének 
 
 ### Biztonsági tesztelés
 
-Egy készülő alkalmazás elengedethetetlen követelménye a kód minőségének ellenőrzése külalak és működés szempontjából. Az alkalmazás különböző komponensei mind különböző programozási nyelven fognak készülni így ezekhez nem használhatjuk ugyanazokat a coding standardeket, ebből kifolyólag különböző statikus kódanalizátorokat kell használnunk. 
+Egy készülő alkalmazás elengedhetetlen követelménye a kód minőségének ellenőrzése külalak és működés szempontjából. Az alkalmazás különböző komponensei mind különböző programozási nyelven fognak készülni így ezekhez nem használhatjuk ugyanazokat a coding standardeket, ebből kifolyólag különböző statikus kódanalizátorokat kell használnunk. 
 
 Az adatbázis feletti 3 fő komponens és biztonsági tesztelése:
 * A szerver Spring Boot Rest API-ként Java nyelven fog íródni. A kódminőséget az Infer statikus analyser segítségével fogjuk ellenőrizni.
