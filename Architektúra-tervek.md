@@ -24,31 +24,41 @@ A rendszer komponens diagramján UMLsec segítségével jelenítünk meg biztons
 A rendszer viselkedésének tervezéséhez minden use-case diagramhoz készítünk szekvencia diagramot.
 
 Regisztráció:
+
 ![Látogató regisztrál](https://user-images.githubusercontent.com/61551640/196533094-8a32f689-4afa-4148-a128-3f4455ba516a.png)
 
 Bejelentkezés:
+
 ![Bejelentkezés](https://user-images.githubusercontent.com/61551640/196533137-b6af02c7-636e-4a2f-acf4-eca54b7a01fb.png)
 
 Megjegyzés írása:
+
 ![Megjegyzés írása](https://user-images.githubusercontent.com/61551640/196533149-07972d6f-5b07-4bac-b0c3-65322baab4ef.png)
 
 Módosítás:
+
 ![Módosítás](https://user-images.githubusercontent.com/61551640/196533160-37334e75-4c83-4929-a523-d39a4735cb86.png)
 
 Kép törlése:
+
 ![Kép törlése](https://user-images.githubusercontent.com/61551640/196533173-d3465611-5e54-4028-b039-c389ee6286b6.png)
 
 Keresés:
+
 ![Keresés](https://user-images.githubusercontent.com/61551640/196533184-62d08270-3cd3-490e-8d2a-2d29c71d4141.png)
 
 Kép feltöltése:
+
 ![képfeltöltés](https://user-images.githubusercontent.com/61804703/196534347-d42b9be6-0ae3-4fd9-8b48-afe75e5c9a8c.jpg)
 
 Kép letöltése:
+
 ![képletöltés](https://user-images.githubusercontent.com/61804703/196534375-a9846a8c-02a7-414e-aaa2-12e607806a81.jpg)
 
 Admin kép feltöltése:
+
 ![admin képfeltöltés](https://user-images.githubusercontent.com/61804703/196534405-da00db5d-19cb-4fff-af61-a98ffb447c99.jpg)
 
 Admin kép letöltése:
+
 ![aadmin képletöltés](https://user-images.githubusercontent.com/61804703/196534421-93fd17ee-09d2-454c-857a-43ec831972b9.jpg)
