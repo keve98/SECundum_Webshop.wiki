@@ -21,4 +21,16 @@ A rendszer komponens diagramján UMLsec segítségével jelenítünk meg biztons
 ![Webshop komponens diagram sec](https://user-images.githubusercontent.com/61551640/196532856-33653b6f-8191-4fd7-8eee-d192aaabe618.png)
 
 ### A rendszer viselkedése
-A rendszer viselkedésének tervezéséhez minden use-case diagramhoz készítünk szekvencia diagramot. 
+A rendszer viselkedésének tervezéséhez minden use-case diagramhoz készítünk szekvencia diagramot.
+
+![Látogató regisztrál](https://user-images.githubusercontent.com/61551640/196533094-8a32f689-4afa-4148-a128-3f4455ba516a.png)
+
+![Bejelentkezés](https://user-images.githubusercontent.com/61551640/196533137-b6af02c7-636e-4a2f-acf4-eca54b7a01fb.png)
+
+![Megjegyzés írása](https://user-images.githubusercontent.com/61551640/196533149-07972d6f-5b07-4bac-b0c3-65322baab4ef.png)
+
+![Módosítás](https://user-images.githubusercontent.com/61551640/196533160-37334e75-4c83-4929-a523-d39a4735cb86.png)
+
+![Kép törlése](https://user-images.githubusercontent.com/61551640/196533173-d3465611-5e54-4028-b039-c389ee6286b6.png)
+
+![Keresés](https://user-images.githubusercontent.com/61551640/196533184-62d08270-3cd3-490e-8d2a-2d29c71d4141.png)
