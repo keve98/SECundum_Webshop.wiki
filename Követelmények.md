@@ -74,7 +74,7 @@ Az adminisztrátorhoz tartozó use-casek:
 
 Az adminisztrátorhoz tartozó assetek hasonlóak a felhasználóhoz tartozó assetekhez. Az assetek közötti kapcsolatok mások, hiszen egy adminisztrátor jogosultsága különbözik egy felhasználó jogosultságától. 
 
-![kép](https://user-images.githubusercontent.com/61551640/196532232-c28f1c65-4b09-42fe-8e3e-f84168436ed5.png)
+![kép](https://user-images.githubusercontent.com/61551640/196532728-82addddf-bc8e-4fc2-91c1-44b8107684da.png)
 
 ### Támadó modell kidolgozása
 A támadó modellhez figyelembe kell vennünk egyes assetek gyengeségeit és azok veszélyeit. A veszélyforrások rendszerezéséhez a STRIDE keretrendszert használhatjuk, melynek elemei a következők: 
