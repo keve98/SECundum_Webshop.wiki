@@ -1,5 +1,5 @@
 ## Követelmények
-VALAMI RIZSA
+A webshop rendszer fejlesztésének első lépése a követelmények meghatározása, ide értve a funkcionális és biztonsági követelményeket is. A funkcionális követelmények meghatározásának eredményeit UML use-case diagramokkal dokumentáljuk. A biztonsági követelmények meghatározásához a Threat, Risk, Vulnerability Analysis módszert használjuk.
 
 ### Funkcionális követelmények
 Többszöri egyeztetés után sikerült összeállítani a rendszerrel szemben támasztott funkcionális követelményeket. A rendszernek többféle felhasználója lesz(adminisztrátor, felhasználó, látogató), így sokféle szcenárióra kell felkészíteni. A legfontosabb felhasználói szcenáriókat az alábbi ábrák ismertetik.
@@ -74,4 +74,4 @@ Az adatbázis feletti 3 fő komponens és biztonsági tesztelése:
 * A szerveren belül található egy natív komponens mely C++ nyelven kerül implementálásra. Ez végzi a CIFF és CAFF fájlok parszolását. Mivel ez a komponens elég sok biztonsági kockázatot rejt magában, mélyreható tesztelésnek fogjuk alávetni. Ehhez a fuzzing programtesztelési technikát fogjuk használni, memóriahasználati szempontból pedig a Valgrind Memcheck toolt. Kódminőség szempontjából szintén az Infer statikus analysert hívjuk segítségül.
 * A webes kliens megvalósítása Angular keretrendszerben JavaScript nyelven történik. Ezen komponens ellenőrzésére a JavaScript security analysis (JSA) toolt fogjuk használni.
  
-Természetesen ezeken felül szükség lesz különböző unit testek írására is, hogy a legkisebb egységes helyes működését is ellenőrizni tudjuk.
+Természetesen ezeken felül szükség lesz különböző unit testek írására is, hogy a legkisebb egységes helyes működését is ellenőrizni tudjuk. További fontos szempont, hogy ne csak a funkciók működésének helyességét, hanem a jogosultsági kérdéseket is teszteljük, ezáltal biztosítva, hogy minden felhasználó csak azt a műveletet hajthassa végre, ami a fiókjának típusához hozzá van rendelve.
