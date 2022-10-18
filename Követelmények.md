@@ -41,7 +41,7 @@ A funkcionális és biztonsági követelmények ismeretében pontosíthatjuk a k
 
 A látogatók három use-case-ben jelennek meg: a regisztrációban, a bejelentkezésben és a keresésben. Ezeket a use-caseket a következő ábra foglalja össze:
 
-A use-casek alapján megállapíthatjuk a megvalósításhoz szükséges asseteket. Ezek közül a fizikai assetek lesznek a szerverek, a fizikai gépek amiken a szoftverek futnak. A távoli eléréshez szükségünk lesz hálózati eszközökre is. Emberi asset egy lesz, csak a látogató. A logikai asset lesz a webszerver, hiszen a látogató egy böngészőben jeleníti meg a webshopot. Emellett még logikai asset az autentikációs komponens, ami a bejelentkezéshez szükséges, ennek hozzáférésre lesz szüksége az adatbázishoz, ahol felhasználói adatok vannak. Logikai assetek továbbá a képkezelő és a felhasználói adatokat kezelő funkciók. Ezek fogják a beérkező kéréseket kiszolgálni. Ezeket az asseteket a következő ábra mutatja:
+A use-casek alapján megállapíthatjuk a megvalósításhoz szükséges asseteket. Ezek közül a fizikai assetek lesznek a szerverek, a fizikai gépek amiken a szoftverek futnak. A távoli eléréshez szükségünk lesz hálózati eszközökre is. Emberi asset egy lesz, csak a látogató. A logikai asset lesz a webszerver, hiszen a látogató egy böngészőben jeleníti meg a webshopot. Emellett még logikai asset az authentikációs komponens, ami a bejelentkezéshez szükséges, ennek hozzáférésre lesz szüksége az adatbázishoz, ahol felhasználói adatok vannak. Logikai assetek továbbá a képkezelő és a felhasználói adatokat kezelő funkciók. Ezek fogják a beérkező kéréseket kiszolgálni. Ezeket az asseteket a következő ábra mutatja:
 
 A felhasználók számára a funkcionális követelmények a következők lesznek:
 * Kép feltöltése és letöltése
@@ -76,3 +76,6 @@ A támadó modellhez figyelembe kell vennünk egyes assetek gyengeségeit és az
   * Túl sok kérés érkezik egyszerre a webszerverhez
 * Elevation of Privilege:
   * Egy látogató felhasználói vagy adminisztrátori jogokhoz jut, vagy egy felhasználó admin jogokhoz jut
+
+## Szükséges biztonsági funkcionalitások
+A biztonsági követelmények kielégítéséhez több biztonsági funkcionalitást kell megterveznünk, implementálnunk és tesztelnünk. Ezeket biztonsági követelmények és az abuse-casek elemzésével kaphatjuk meg. Először az authentikációt kell megvalósítani, ez a mi esetünkben egy felhasználónév és jelszó alapú authentikáció. Az oldalt használókat háromféle szerepre oszthatjuk: látogató, felhasználó és adminisztrátor. Az egyes szerepkörökhöz más jogosultságok tartoznak, ezért minden tevékenyég előtt ellenőrizni kell, hogy az oldalt használó személynek mihez van jogosultsága. Ehhez szerep alapú authorizáció kell. Az adminisztrátori tevékenység annyiban korlátozva van, hogy felhasználói képeket nem tölthetnek se fel, se le, ezzel korlátozva a visszaélést. Ezen felül az adminok elszámoltathatóságához (és a felhasználókéhoz is) naplózás kerül a rendszerbe. Az adatbázisunkat védeni kell szivárgás és illetéktelen hozzáférés ellen. A felhasználói adatokat védenünk kell átvitel és tárolás során, jelszavakat pedig érdemes hash-elni és salt-olni. Emellett még bevezetünk egy jelszó policy-t is.  
