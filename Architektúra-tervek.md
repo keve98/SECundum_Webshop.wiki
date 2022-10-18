@@ -35,10 +35,10 @@ A rendszer viselkedésének tervezéséhez minden use-case diagramhoz készítü
 
 ![Keresés](https://user-images.githubusercontent.com/61551640/196533184-62d08270-3cd3-490e-8d2a-2d29c71d4141.png)
 
-![képfeltölés](https://user-images.githubusercontent.com/61804703/196533621-6f8ad774-011e-4867-a484-8c9a9e6b45a7.PNG)
+![képfeltöltés](https://user-images.githubusercontent.com/61804703/196534347-d42b9be6-0ae3-4fd9-8b48-afe75e5c9a8c.jpg)
 
-![képletöltés](https://user-images.githubusercontent.com/61804703/196533738-c0d2f918-aceb-4d08-b27d-94335e0be5af.PNG)
+![képletöltés](https://user-images.githubusercontent.com/61804703/196534375-a9846a8c-02a7-414e-aaa2-12e607806a81.jpg)
 
-![admin képfeltölés](https://user-images.githubusercontent.com/61804703/196533778-ede90c39-c037-4ede-93d9-f667e9716320.PNG)
+![admin képfeltöltés](https://user-images.githubusercontent.com/61804703/196534405-da00db5d-19cb-4fff-af61-a98ffb447c99.jpg)
 
-![admin képletöltés](https://user-images.githubusercontent.com/61804703/196533813-e813922b-c890-4cfd-b960-323c0d970b11.PNG)
+![aadmin képletöltés](https://user-images.githubusercontent.com/61804703/196534421-93fd17ee-09d2-454c-857a-43ec831972b9.jpg)
