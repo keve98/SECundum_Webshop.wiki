@@ -20,7 +20,7 @@ Az elgondolás a következő volt: megnéztük a program indulásakor és a fut�
 
 ![image](https://user-images.githubusercontent.com/47779579/205449237-bf33654a-3538-4508-878c-65e9ba31eb9b.png)
 
-(A képen egy jó formátumú caff kép beolvasásával teszteltünk de később a hibás megoldásra is megnéztük a memóriát)
+(A képen egy jó formátumú caff kép beolvasásával teszteltünk de később a hibás megoldásra is megnéztük a memóriát).
 Az első és második breakpointnál is csináltunk egy snapshotot a memóriáról és azokat hasonlítottuk össze és ez jelezte is nekünk, hogy van memóriaszivárgás.
 
 ![image](https://user-images.githubusercontent.com/47779579/205449327-bbda0a37-b30d-40d7-8559-02000f072c9f.png)
@@ -36,8 +36,9 @@ Látható, hogy a memóriaszivárgás teljesen megszűnt, ugyanis a fennmaradó 
 
 ## Unit tesztelés
 
-az endpointokra érkezett hívásokat teszteltük, http response-t vizsgálunk, 
-A tesztek lefutottak sikeres, a kimenet itt látható:
+Unit tesztelésre a backenden került sor, amit Java nyelven implementáltunk.
+Leteszteltük egyesével az üzleti logika azon részéhez tartozó függvényeket, amik az endpointra érkező különböző hívásoknál futnak le, mint pl.: login, kommentelés, képek lekérdezése.
+A Unit tesztekben megadtuk az adatokat és az azokhoz tartozó elvárt kimenetet (http response). Leteszteltük a backend alkalmazást valid és invalid hívásokkal is, a tesztek lefutottak sikeresen, a kimenet alább látható:
 
 ![image](https://user-images.githubusercontent.com/47779579/205450417-6bd8e5d5-6d06-4cdd-9641-a8efe3c5bfc4.png)
 
