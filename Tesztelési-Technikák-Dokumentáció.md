@@ -25,3 +25,8 @@ Látható, hogy a memóriaszivárgás teljesen megszűnt, ugyanis a fennmaradó 
 ![image](https://user-images.githubusercontent.com/47779579/205449725-6b3cd2ca-e1e1-4d6c-8555-5daef1cd60b8.png)
 
 ## Unit tesztelés
+
+az endpointokra érkezett hívásokat teszteltük, http response-t vizsgálunk, 
+A tesztek lefutottak sikeres, a kimenet itt látható:
+![image](https://user-images.githubusercontent.com/47779579/205450417-6bd8e5d5-6d06-4cdd-9641-a8efe3c5bfc4.png)
+
