@@ -1,6 +1,6 @@
 ## Codacy Static Analysis Tool
 
-A SonarCube statikus toolt nem sikerült működésre bírni több különböző környezetben sem, ezért úgy döntöttünk, hogy a Codacy Static Analysis tool-al ellenőrízzük a megírt kódok minőségét. Az eszköznek megadtuk a github projektünk linkjét és az egy dashboard segítségével sikeres analizálta is a kisebb-nagyobb problémákat. Ez a következő felületen részletesen is áttekinthető: https://app.codacy.com/gh/keve98/SECundum_Webshop/dashboard?branch=main.
+A SonarQube statikus toolt nem sikerült működésre bírni több különböző környezetben sem, ezért úgy döntöttünk, hogy a Codacy Static Analysis tool-al ellenőrízzük a megírt kódok minőségét. Az eszköznek megadtuk a github projektünk linkjét és az egy dashboard segítségével sikeres analizálta is a kisebb-nagyobb problémákat. Ez a következő felületen részletesen is áttekinthető: https://app.codacy.com/gh/keve98/SECundum_Webshop/dashboard?branch=main.
 A Codacy által detektált issue-kat 3 csoportra osztottuk: backend, frontend, parser.
 Mivel úgy terveztük, hogy mindegyik platformon futtatunk statikus analyzert, ezért a Codacy nagyon hasznosnak bizonyult abból a szempontból, hogy a projekt egészét átnézte nekünk.
 Elsőként a parser issue-it tekintettük át, ebből 12 volt, amiből 6 minor 6 pedig medium szintű a tool szerint.
