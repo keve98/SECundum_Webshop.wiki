@@ -8,10 +8,12 @@ Elsőként a parser issue-it tekintettük át, ebből 12 volt, amiből 6 minor 6
 ![image](https://user-images.githubusercontent.com/47779579/205448878-aacbbb4c-4f8b-4537-8e2f-5961c3db9c4e.png)
 
 Ezeket átnézve úgy láttuk, hogy a medium szintűek a dinamikus memóriafoglalás miatt ajánlják, hogy copy constructort is készítsünk a különböző cpp-s osztályoknak. A parser viszont ezekből az objektumokból mindig pontosan csak egyet tárol a memóriában és sehol sincs másolás vagy "=" értékadás, ezért nem volt szükség ezen issuek javítására.
-Második volt a backendhez tartozó issue-k átnézése...
-TODO
-Végül pedig a frontend következett...
-TODO
+Második volt a backendhez tartozó issue-k átnézése. Itt főként "unused import" issue-kat találtunk, ezeket javítottuk is. Ezeken kívül még olyan problémákat detektáltunk, amik generált programrészek.
+Végül pedig a frontend következett. Ennél a komponensnél jelezte a tool a legtöbb issue-t (több mint 100).
+
+![image](https://user-images.githubusercontent.com/47779579/205453655-338985a9-fe6e-4f9b-a39a-4413790c0338.png)
+
+Átnézés után találtunk néhány fals issue-t, amik az importokat jelezték kritikus hibának, ezeket figyelmen kívül hagytuk. A többiből megpróbáltunk a rendelkezésünkre álló időn belül a hasznos jelzéseket kijavítani.
 
 ## Visual Studio 2019 Memory Diagnostic Tool
 
@@ -41,4 +43,9 @@ Leteszteltük egyesével az üzleti logika azon részéhez tartozó függvények
 A Unit tesztekben megadtuk az adatokat és az azokhoz tartozó elvárt kimenetet (http response). Leteszteltük a backend alkalmazást valid és invalid hívásokkal is, a tesztek lefutottak sikeresen, a kimenet alább látható:
 
 ![image](https://user-images.githubusercontent.com/47779579/205450417-6bd8e5d5-6d06-4cdd-9641-a8efe3c5bfc4.png)
+
+
+## Fuzzing
+
+A parser átnézése után rájöttünk, hogy az egyetlen bemenete egy string ami a beolvasott fájl elérési útja. Ha ez hibásan vagy nincs beadva, akkor bármilyen másik esetben exception keletkezik, ami a lekezelésnél kiír a konzolra egy hibaüzenetet. Ezért végül nem futtattunk fuzzingot a parser-en.
 
