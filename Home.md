@@ -4,3 +4,5 @@
 * [Architektúra tervek](https://github.com/keve98/SECundum_Webshop/wiki/Architekt%C3%BAra-tervek)
 ## Tesztelési tervek
 * [Tesztelési tervek](https://github.com/keve98/SECundum_Webshop/wiki/Tesztel%C3%A9si-tervek)
+## Tesztelési technikák dokumentáció
+* [Tesztelési technikák]
